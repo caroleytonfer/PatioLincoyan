@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuntas Burgers · Patio Lincoyán</title>
+  <meta name="claude:search" content="Menú digital de un carro de hamburguesas smash. Tiene carrusel de fotos, destacados, pestañas de comida y bebestibles y fichas de producto con precios simple, doble y triple. Diseño oscuro con dorado, solo HTML y CSS.">
+  <meta name="description" content="Menú de Yuntas Burgers en el Patio Lincoyán, Concepción.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bebas-neue@5/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/800.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===== BARRA SUPERIOR ===== -->
+  <nav class="barra">
+    <div class="contenedor">
+      <a class="volver" href="index.html">‹ Patio Lincoyán</a>
+      <span class="nombre">Yuntas Burgers</span>
+    </div>
+  </nav>
+
+  <!-- ===== CARRUSEL (se desliza con el dedo) ===== -->
+ <div class="carrusel">
+  <div class="diapositivas">
+    <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-1.jpg')"></div><img src="img/yuntas/banner-1.jpg" alt="Hamburguesa Yuntas"></div>
+    <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-2.jpg')"></div><img src="img/yuntas/banner-2.jpg" alt="Blue Jam"></div>
+    <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-3.jpg')"></div><img src="img/yuntas/banner-3.jpg" alt="La Tocino"></div>
+    <!-- copia de la primera foto -->
+    <div class="diapositiva" aria-hidden="true"><div class="difuso" style="background-image:url('img/yuntas/banner-1.jpg')"></div><img src="img/yuntas/banner-1.jpg" alt=""></div>
+  </div>
+  <div class="puntos"><span></span><span></span><span></span></div>
+</div>
+    <!-- ===== DATOS DEL CARRO ===== -->
+    <div class="encabezado-carro">
+      <img src="img/yuntas/logo.jpg" alt="Logo Yuntas Burgers">
+      <div>
+        <h1>Yuntas Burgers</h1>
+        <p>Smash burgers · Patio Lincoyán</p>
+      </div>
+    </div>
+    <div class="aviso">★ Todas las hamburguesas incluyen papas fritas naturales</div>
+    <a class="boton" id="boton-menu" href="#menu-imagen">Ver menú en imagen</a>
+    <!-- Redes del carro (descomenta y completa):
+    <div class="datos">
+      <a class="pastilla" href="https://instagram.com/USUARIO" target="_blank" rel="noopener">Instagram</a>
+      <a class="pastilla" href="https://wa.me/569XXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    -->
+
+    <!-- ===== DESTACADOS ===== -->
+    <h2 class="subtitulo">Destacados</h2>
+    <div class="destacados">
+      <a class="destacado" href="#ver-la-tocino">
+        <div class="foto"><img src="img/yuntas/la-tocino.jpg" alt="La Tocino"></div>
+        <div class="texto"><h3>La Tocino</h3><p>Smash Angus, doble cheddar, cebolla caramelizada con sriracha, soya y miel, tocinos ahumados.</p><span class="precio"><small>desde</small>$7.990</span></div>
+      </a>
+      <a class="destacado" href="#ver-blue-jam">
+        <div class="foto"><img src="img/yuntas/blue-jam.jpg" alt="Blue Jam"></div>
+        <div class="texto"><h3>Blue Jam</h3><p>Doble Smash Angus, queso azul suavizado, jam dulce de tocino y cebolla crispy.</p><span class="precio"><small>desde</small>$7.990</span></div>
+      </a>
+      <a class="destacado" href="#ver-la-champi">
+        <div class="foto"><img src="img/yuntas/la-champi.jpg" alt="La Champi"></div>
+        <div class="texto"><h3>La Champi</h3><p>Champiñones salteados con ajo negro, miel de jalapeño y mayo trufada.</p><span class="precio"><small>desde</small>$7.990</span></div>
+      </a>
+      <a class="destacado" href="#ver-blue-berry">
+        <div class="foto"><img src="img/yuntas/blue-berry.jpg" alt="Blue Berry"></div>
+        <div class="texto"><h3>Blue Berry</h3><p>Doble Smash Angus, queso azul suavizado, arándanos dulces y cebolla crispy.</p><span class="precio"><small>desde</small>$7.990</span></div>
+      </a>
+    </div>
+
+    <!-- ===== PESTAÑAS (radio buttons, sin JavaScript) ===== -->
+    <input class="pestanas-radio" type="radio" name="pestana" id="tab-comida" checked>
+    <input class="pestanas-radio" type="radio" name="pestana" id="tab-bebestibles">
+    <div class="pestanas">
+      <label for="tab-comida">Comida</label>
+      <label for="tab-bebestibles">Bebestibles</label>
+    </div>
+
+    <!-- ===== PANEL COMIDA ===== -->
+    <section class="panel" id="panel-comida">
+      <div class="categorias">
+        <a href="#las-smash">Las Smash</a>
+        <a href="#las-blue">Las Blue</a>
+        <a href="#extras">Acompañamientos y extras</a>
+      </div>
+
+      <div class="categoria" id="las-smash">
+        <h2 class="subtitulo">Las Smash</h2>
+        <p class="nota">Elige tamaño: Simple $7.990 · Doble $9.990 · Triple $11.990</p>
+
+        <a class="producto" id="la-tocino" href="#ver-la-tocino">
+          <div class="texto"><h3>La Tocino</h3><p>Pan de papa, Salsa Yuntas, Smash Angus, doble cheddar, cebolla caramelizada con sriracha, soya y miel, tocinos ahumados crocantes.</p><span class="precio"><small>desde</small>$7.990</span></div>
+          <div class="mini"><img src="img/yuntas/la-tocino.jpg" alt=""></div>
+        </a>
+        <a class="producto" id="la-sweet-bacon" href="#ver-la-sweet-bacon">
+          <div class="texto"><h3>La Sweet Bacon</h3><p>Pan de papa, Salsa Yuntas, Smash Angus, doble cheddar, pepinillos, jam dulce de tocino y salsa.</p><span class="precio"><small>desde</small>$7.990</span></div>
+          <div class="mini"><img src="img/yuntas/la-sweet-bacon.jpg" alt=""></div>
+        </a>
+        <a class="producto" id="la-champi" href="#ver-la-champi">
+          <div class="texto"><h3>La Champi</h3><p>Pan de papa, Salsa Yuntas, Smash Angus, doble cheddar, cebolla crispy, champiñones salteados con ajo negro, miel de jalapeño y mayo trufada.</p><span class="precio"><small>desde</small>$7.990</span></div>
+          <div class="mini"><img src="img/yuntas/la-champi.jpg" alt=""></div>
+        </a>
+      </div>
+
+      <div class="categoria" id="las-blue">
+          <h2 class="subtitulo">Las Blue</h2>
+         <!----- <p class="nota">Doble smash con queso azul</p> -->
+          <p class="nota">Elige tamaño: Simple $7.990 · Doble $9.990 · Triple $11.990</p>
+
+          <a class="producto" id="blue-jam" href="#ver-blue-jam">
+              <div class="texto"><h3>Blue Jam</h3><p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, jam dulce de tocino, cebolla crispy y salsa.</p><span class="precio"><small>desde</small>$7.990</span></div>
+              <div class="mini"><img src="img/yuntas/blue-jam.jpg" alt=""></div>
+          </a>
+          <a class="producto" id="blue-berry" href="#ver-blue-berry">
+              <div class="texto"><h3>Blue Berry</h3><p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, arándanos dulces, cebolla crispy y salsa.</p><span class="precio"><small>desde</small>$7.990</span></div>
+              <div class="mini"><img src="img/yuntas/blue-berry.jpg" alt=""></div>
+          </a>
+      </div>
+
+      <div class="categoria" id="extras">
+        <h2 class="subtitulo">Acompañamientos y extras</h2>
+        <div class="producto">
+          <div class="texto"><h3>Papas fritas naturales</h3><p>Incluidas con todas las hamburguesas.</p><span class="precio">Incluidas</span></div>
+          <div class="mini"><img src="img/yuntas/papas.jpg" alt=""></div>
+        </div>
+        <div class="producto">
+          <div class="texto"><h3>Pan negro</h3><p>Prueba cualquier hamburguesa con nuestro pan negro.</p><span class="precio">Adicional</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PANEL BEBESTIBLES ===== -->
+    <section class="panel" id="panel-bebestibles">
+      <div class="categoria">
+        <h2 class="subtitulo">Bebidas</h2>
+        <div class="producto">
+          <div class="texto"><h3>Bebida en lata</h3><p>Coca-Cola Zero y otros sabores disponibles.</p><span class="precio">$1.000</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="delivery">También por delivery en <b>UberEats</b><b>PedidosYa</b></div>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <div class="nombre-pie">Patio Lincoyán</div>
+      <div class="datos"><a class="pastilla" href="index.html">‹ Ver todos los carros</a></div>
+      <p>© 2026 Patio Lincoyán · Menús digitales</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FICHAS DE PRODUCTO (se abren con :target, sin JavaScript)
+       Cada ficha tiene id="ver-..." y se cierra volviendo al producto.
+       ========================================================= -->
+  <div class="ventana" id="ver-la-tocino">
+    <a class="fondo-cerrar" href="#la-tocino" aria-label="Cerrar"></a>
+    <div class="hoja">
+      <a class="cerrar" href="#la-tocino" aria-label="Cerrar">×</a>
+      <div class="grande"><img src="img/yuntas/la-tocino.jpg" alt="La Tocino"></div>
+      <div class="texto">
+        <h3>La Tocino</h3>
+        <p>Pan de papa, Salsa Yuntas, Smash Angus, doble cheddar, cebolla caramelizada con sriracha, soya y miel, tocinos ahumados crocantes.</p>
+        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ventana" id="ver-la-sweet-bacon">
+    <a class="fondo-cerrar" href="#la-sweet-bacon" aria-label="Cerrar"></a>
+    <div class="hoja">
+      <a class="cerrar" href="#la-sweet-bacon" aria-label="Cerrar">×</a>
+      <div class="grande"><img src="img/yuntas/la-sweet-bacon.jpg" alt="La Sweet Bacon"></div>
+      <div class="texto">
+        <h3>La Sweet Bacon</h3>
+        <p>Pan de papa, Salsa Yuntas, Smash Angus, doble cheddar, pepinillos, jam dulce de tocino y salsa.</p>
+        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ventana" id="ver-la-champi">
+    <a class="fondo-cerrar" href="#la-champi" aria-label="Cerrar"></a>
+    <div class="hoja">
+      <a class="cerrar" href="#la-champi" aria-label="Cerrar">×</a>
+      <div class="grande"><img src="img/yuntas/la-champi.jpg" alt="La Champi"></div>
+      <div class="texto">
+        <h3>La Champi</h3>
+        <p>Pan de papa, Salsa Yuntas, Smash Angus, doble cheddar, cebolla crispy, champiñones salteados con ajo negro, miel de jalapeño y mayo trufada.</p>
+        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ventana" id="ver-blue-jam">
+    <a class="fondo-cerrar" href="#blue-jam" aria-label="Cerrar"></a>
+    <div class="hoja">
+      <a class="cerrar" href="#blue-jam" aria-label="Cerrar">×</a>
+      <div class="grande"><img src="img/yuntas/blue-jam.jpg" alt="Blue Jam"></div>
+      <div class="texto">
+        <h3>Blue Jam</h3>
+        <p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, jam dulce de tocino, cebolla crispy y salsa.</p>
+        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ventana" id="ver-blue-berry">
+    <a class="fondo-cerrar" href="#blue-berry" aria-label="Cerrar"></a>
+    <div class="hoja">
+      <a class="cerrar" href="#blue-berry" aria-label="Cerrar">×</a>
+      <div class="grande"><img src="img/yuntas/blue-berry.jpg" alt="Blue Berry"></div>
+      <div class="texto">
+        <h3>Blue Berry</h3>
+        <p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, arándanos dulces, cebolla crispy y salsa.</p>
+        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menú completo en imagen -->
+  <div class="ventana" id="menu-imagen">
+    <a class="fondo-cerrar" href="#boton-menu" aria-label="Cerrar"></a>
+    <div class="hoja completa">
+      <a class="cerrar" href="#boton-menu" aria-label="Cerrar">×</a>
+      <img src="img/yuntas/menu.jpg" alt="Menú completo de Yuntas Burgers">
+    </div>
+  </div>
+
+</body>
+</html>
