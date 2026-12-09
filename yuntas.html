@@ -23,16 +23,19 @@
   </nav>
 
   <!-- ===== CARRUSEL (se desliza con el dedo) ===== -->
- <div class="carrusel">
-  <div class="diapositivas">
-    <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-1.jpg')"></div><img src="img/yuntas/banner-1.jpg" alt="Hamburguesa Yuntas"></div>
-    <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-2.jpg')"></div><img src="img/yuntas/banner-2.jpg" alt="Blue Jam"></div>
-    <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-3.jpg')"></div><img src="img/yuntas/banner-3.jpg" alt="La Tocino"></div>
-    <!-- copia de la primera foto -->
-    <div class="diapositiva" aria-hidden="true"><div class="difuso" style="background-image:url('img/yuntas/banner-1.jpg')"></div><img src="img/yuntas/banner-1.jpg" alt=""></div>
+  <div class="carrusel">
+    <div class="diapositivas">
+      <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-1.jpg')"></div><img src="img/yuntas/banner-1.jpg" alt="Hamburguesa Yuntas"></div>
+      <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-2.jpg')"></div><img src="img/yuntas/banner-2.jpg" alt="Blue Jam de Yuntas Burgers"></div>
+      <div class="diapositiva"><div class="difuso" style="background-image:url('img/yuntas/banner-3.jpg')"></div><img src="img/yuntas/banner-3.jpg" alt="La Tocino Smash"></div>
+      <!-- Copia de la primera foto: permite que el giro vuelva al inicio sin salto -->
+      <div class="diapositiva" aria-hidden="true"><div class="difuso" style="background-image:url('img/yuntas/banner-1.jpg')"></div><img src="img/yuntas/banner-1.jpg" alt=""></div>
+    </div>
+    <div class="puntos"><span></span><span></span><span></span></div>
   </div>
-  <div class="puntos"><span></span><span></span><span></span></div>
-</div>
+
+  <main class="contenedor">
+
     <!-- ===== DATOS DEL CARRO ===== -->
     <div class="encabezado-carro">
       <img src="img/yuntas/logo.jpg" alt="Logo Yuntas Burgers">
@@ -59,7 +62,7 @@
       </a>
       <a class="destacado" href="#ver-blue-jam">
         <div class="foto"><img src="img/yuntas/blue-jam.jpg" alt="Blue Jam"></div>
-        <div class="texto"><h3>Blue Jam</h3><p>Doble Smash Angus, queso azul suavizado, jam dulce de tocino y cebolla crispy.</p><span class="precio"><small>desde</small>$7.990</span></div>
+        <div class="texto"><h3>Blue Jam</h3><p>Doble Smash Angus, queso azul suavizado, jam dulce de tocino y cebolla crispy.</p><span class="precio">$10.990</span></div>
       </a>
       <a class="destacado" href="#ver-la-champi">
         <div class="foto"><img src="img/yuntas/la-champi.jpg" alt="La Champi"></div>
@@ -67,7 +70,7 @@
       </a>
       <a class="destacado" href="#ver-blue-berry">
         <div class="foto"><img src="img/yuntas/blue-berry.jpg" alt="Blue Berry"></div>
-        <div class="texto"><h3>Blue Berry</h3><p>Doble Smash Angus, queso azul suavizado, arándanos dulces y cebolla crispy.</p><span class="precio"><small>desde</small>$7.990</span></div>
+        <div class="texto"><h3>Blue Berry</h3><p>Doble Smash Angus, queso azul suavizado, arándanos dulces y cebolla crispy.</p><span class="precio">$10.990</span></div>
       </a>
     </div>
 
@@ -106,18 +109,17 @@
       </div>
 
       <div class="categoria" id="las-blue">
-          <h2 class="subtitulo">Las Blue</h2>
-         <!----- <p class="nota">Doble smash con queso azul</p> -->
-          <p class="nota">Elige tamaño: Simple $7.990 · Doble $9.990 · Triple $11.990</p>
+        <h2 class="subtitulo">Las Blue</h2>
+        <p class="nota">Doble smash con queso azul</p>
 
-          <a class="producto" id="blue-jam" href="#ver-blue-jam">
-              <div class="texto"><h3>Blue Jam</h3><p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, jam dulce de tocino, cebolla crispy y salsa.</p><span class="precio"><small>desde</small>$7.990</span></div>
-              <div class="mini"><img src="img/yuntas/blue-jam.jpg" alt=""></div>
-          </a>
-          <a class="producto" id="blue-berry" href="#ver-blue-berry">
-              <div class="texto"><h3>Blue Berry</h3><p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, arándanos dulces, cebolla crispy y salsa.</p><span class="precio"><small>desde</small>$7.990</span></div>
-              <div class="mini"><img src="img/yuntas/blue-berry.jpg" alt=""></div>
-          </a>
+        <a class="producto" id="blue-jam" href="#ver-blue-jam">
+          <div class="texto"><h3>Blue Jam</h3><p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, jam dulce de tocino, cebolla crispy y salsa.</p><span class="precio">$10.990</span></div>
+          <div class="mini"><img src="img/yuntas/blue-jam.jpg" alt=""></div>
+        </a>
+        <a class="producto" id="blue-berry" href="#ver-blue-berry">
+          <div class="texto"><h3>Blue Berry</h3><p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, arándanos dulces, cebolla crispy y salsa.</p><span class="precio">$10.990</span></div>
+          <div class="mini"><img src="img/yuntas/blue-berry.jpg" alt=""></div>
+        </a>
       </div>
 
       <div class="categoria" id="extras">
@@ -204,8 +206,7 @@
       <div class="texto">
         <h3>Blue Jam</h3>
         <p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, jam dulce de tocino, cebolla crispy y salsa.</p>
-        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
-      </div>
+        <span class="precio">$10.990</span>
       </div>
     </div>
   </div>
@@ -218,8 +219,7 @@
       <div class="texto">
         <h3>Blue Berry</h3>
         <p>Pan de papa, Salsa Yuntas, doble Smash Angus, queso azul suavizado, arándanos dulces, cebolla crispy y salsa.</p>
-        <div class="opciones"><div><span>Simple</span><span>$7.990</span></div><div><span>Doble</span><span>$9.990</span></div><div><span>Triple</span><span>$11.990</span></div></div>
-      </div>
+        <span class="precio">$10.990</span>
       </div>
     </div>
   </div>
